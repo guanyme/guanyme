@@ -35,15 +35,15 @@
     <tr></tr>
     <tr align="center">
       <td colspan="2">
-        <a href="https://github.com/guanyme/github-readme-activity-graph">
+        <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
           <picture>
             <source
               media="(prefers-color-scheme: dark)"
-              srcset="https://github-readme-activity-graph.guany.me/graph?username=guanyme&bg_color=00000000&color=ecf0f1&line=3498db&point=ecf0f1&area=true&hide_border=true"
+              srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=guanyme&bg_color=00000000&color=ecf0f1&line=3498db&point=ecf0f1&area=true&hide_border=true"
             />
             <img
               align="center"
-              src="https://github-readme-activity-graph.guany.me/graph?username=guanyme&bg_color=00000000&color=121212&line=3498db&point=121212&area=true&hide_border=true"
+              src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=guanyme&bg_color=00000000&color=121212&line=3498db&point=121212&area=true&hide_border=true"
               alt="Guany 的 GitHub 活动图"
             />
           </picture>
